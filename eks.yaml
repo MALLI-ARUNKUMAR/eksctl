@@ -12,3 +12,5 @@ managedNodeGroups:
       - t3.large
     spot: true
     desired capacity: 2
+    volumeSize: 30
+    volumeType: gp3
